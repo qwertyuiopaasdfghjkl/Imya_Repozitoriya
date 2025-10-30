@@ -1,0 +1,26 @@
+using System;
+
+public class user
+{
+    public int Id { get; set; }
+    public string Name { get; set; }
+    public string Mail { get; set; }
+    public void write()
+    {
+        Console.WriteLine($"Пользователь: {Name}");
+        Console.WriteLine($"Mail: {Mail}");
+        Console.WriteLine($"Id: {Id}");
+
+    }
+}
+public class prog
+{
+    public static void Main(string[] args)
+    {
+        user user = new user();
+        user.Id = 12;
+        user.Name = "Дмитрий";
+        user.Mail = "try@mail.com";
+        user.write();
+    }
+}
